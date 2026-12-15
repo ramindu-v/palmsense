@@ -1,0 +1,41 @@
+# --- Secrets and local configuration (never commit) ---
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.key
+*.pem
+
+# --- Private runtime data: SQLite DB, encrypted templates, audit logs ---
+data/*
+!data/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Real biometric / personal photographs (only the synthetic dataset is public) ---
+Hands_palm_*/
+dataset/
+dataset_real/
+uploads/
+captures/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# --- Editors and OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
